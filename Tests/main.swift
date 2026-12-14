@@ -1,0 +1,10 @@
+import Foundation
+precondition(Lesson.all[1].notes == [55,57,59,60,62,64,66,67,66,64,62,60,59,57,55])
+precondition(Lesson.fingering(71) == "A 弦 · 1 指")
+var s = PracticeSession()
+precondition(!s.consume(hz: 440, target: 69, now: 0, tolerance: 25))
+precondition(!s.consume(hz: 440, target: 69, now: 0.15, tolerance: 25))
+precondition(s.consume(hz: 440, target: 69, now: 0.31, tolerance: 25))
+precondition(s.index == 1)
+precondition(!s.consume(hz: 880, target: 69, now: 1, tolerance: 25))
+print("Core tests passed")

@@ -1,0 +1,22 @@
+name: ViolinScaleStudio
+options:
+  deploymentTarget:
+    iOS: '16.0'
+targets:
+  ViolinScaleStudio:
+    type: application
+    platform: iOS
+    sources:
+      - ViolinScaleStudioApp.swift
+      - BeginnerLesson.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.violinscalestudio
+        SWIFT_VERSION: '5.0'
+        TARGETED_DEVICE_FAMILY: '1,2'
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: '需要麦克风权限以在本机分析小提琴音准。'
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_CFBundleDisplayName: '小提琴音阶教练'
+        MARKETING_VERSION: '0.3.0'
+        CURRENT_PROJECT_VERSION: '1'
